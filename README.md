@@ -10,10 +10,10 @@ That background shapes what I check. If a model builds a budget, I change the as
 ## Three examples to start with
 
 ### [Evaluating an event financial model](07-domain-expert-evaluation/)
-An attendance forecast drops, but a flawed model still shows a healthy margin. This example traces the errors, corrects the calculations, and explains what leadership needs to know before approving the plan. Start with the decision memo; you don't need to read the code.
+An attendance forecast drops, but a flawed model still shows a healthy margin. This example traces the errors, corrects the calculations, and explains what leadership needs to know before approving the plan. Start with the [decision memo](07-domain-expert-evaluation/decision-memo.md); you don't need to read the code.
 
 ### [Building a benchmark and answer key](02-benchmark-authoring-and-recalibration/)
-A fictional aircraft record provides a small, complete example of task design. The first task asks for facts. The second asks what those facts actually establish. Both include scoring rules and a finished answer key.
+A fictional aircraft record provides a small, complete example of task design. The first task asks for facts. The second asks what those facts actually establish. Both include scoring rules and a finished answer key. See the [observed model runs](02-benchmark-authoring-and-recalibration/observed-run.md) for results from testing both versions.
 
 ### [Resolving a reviewer disagreement](04-reviewer-qa-and-calibration/)
 Two reviewers disagree about a policy summary. I explain the unsupported claim, why it matters, and how I would clarify the guideline and give feedback.
