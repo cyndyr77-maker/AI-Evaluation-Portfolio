@@ -1,7 +1,7 @@
 # Experience summary
 
 ## AI training and evaluation projects | 2025–Present
-Independent contract assignments across benchmark design, rubric development, golden responses, RLHF preference ranking, multimodal evaluation, and reviewer QA. Designed 75–100 benchmark tasks and reviewed hundreds of submissions across projects. The examples in this portfolio were created separately to illustrate that work.
+Independent contract assignments across benchmark design, rubric development, golden responses, RLHF preference ranking, multimodal evaluation, and reviewer QA. Designed 100+ benchmark tasks and reviewed 100+ submissions across projects. The examples in this portfolio were created separately to illustrate that work.
 
 ## Executive operations | 2020–Present
 Executive presentations, leadership meeting materials, team updates, action tracking, global scheduling, travel, and expenses. Worked with a new travel-management partner and internal teams to improve booking workflows, communication, and escalation handling.
@@ -12,7 +12,7 @@ Executive presentations, leadership meeting materials, team updates, action trac
 - Recommended program changes during an economic downturn to protect margins while preserving attendee experience.
 - Negotiated vendor contracts and led sponsorship fulfillment; contributed to package design and pricing.
 - Recruited and managed up to six direct reports, including teams in Latin America and Australia, and led broader event teams of approximately 20.
-- Coordinated a new-build G650 acquisition and entry into service, major maintenance, domestic flight planning, international planning through a specialist provider, and pilot/mechanic scheduling.
+- Coordinated a new-build business jet acquisition and entry into service, major maintenance, domestic flight planning, international planning through a specialist provider, and pilot/mechanic scheduling.
 - Maintained safety and compliance records and partnered with finance on aviation costs.
 
 ## Customer and referral operations | 1996–2000
