@@ -20,6 +20,7 @@ Two reviewers disagree about a policy summary. I explain the unsupported claim, 
 
 ## More of my work
 
+- [Evaluating an AI agent during an executive travel disruption](09-executive-travel-agent-evaluation/README.md) · A canceled flight, an arrival deadline, and a road closure that changes the recommendation.
 - [Venue selection and rubric scoring](01-rubric-design-and-model-evaluation/)
 - [Writing fair questions about video](03-multimodal-model-stumping/)
 - [Analyzing unsupported claims and incomplete answers](05-model-failure-analysis/)
